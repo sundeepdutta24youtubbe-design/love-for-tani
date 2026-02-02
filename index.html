@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>From My Heart ❤️</title>
+
+<style>
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #ffd1dc, #fdeff2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    width: 420px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    position: relative;
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+p {
+    font-size: 18px;
+    color: #444;
+    line-height: 1.6;
+}
+
+button {
+    padding: 10px 28px;
+    border-radius: 25px;
+    margin: 12px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.yes {
+    background: #ff5f7e;
+    color: white;
+}
+
+.no {
+    background: #dcdcdc;
+    color: #555;
+    position: absolute;
+}
+
+#message {
+    display: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card" id="question">
+    <p>
+        In a world full of uncertainties, my heart still finds peace in you.
+        I don’t promise perfection, but I promise effort, honesty,
+        and a love that chooses you every single day.
+        <br><br>
+        Will you walk this journey with me?
+    </p>
+
+    <button class="yes" onclick="showLove()">Yes ❤️</button>
+    <button class="no" id="noBtn">No</button>
+</div>
+
+<div class="card" id="message">
+    <p>
+        Tani,<br><br>
+        You didn’t just say yes to a question —
+        you said yes to my heart, my flaws, my growth,
+        and every version of me that still chooses you.
+        <br><br>
+        I promise to stand beside you on calm days
+        and hold you closer on the difficult ones.
+        In every universe, in every lifetime,
+        my soul will always choose you.
+        <br><br>
+        💖 Always yours.
+    </p>
+</div>
+
+<script>
+const noBtn = document.getElementById("noBtn");
+
+// No button runs away
+noBtn.addEventListener("mouseover", () => {
+    const x = Math.random() * (window.innerWidth - 150);
+    const y = Math.random() * (window.innerHeight - 100);
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+});
+
+// Show love message on YES
+function showLove() {
+    document.getElementById("question").style.display = "none";
+    document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
